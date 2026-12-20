@@ -67,7 +67,7 @@ systemd · Playwright (browser checks) · pytest
 
 ## Support investigations
 
-Two real cases, written in the structure I used for incidents in IT service management: report,
+Two real cases, written in a standard incident structure: report,
 triage, investigation, root cause, resolution, communication. Server names, internal addresses,
 file paths and code are left out.
 
